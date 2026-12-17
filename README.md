@@ -15,11 +15,11 @@ I build and ship production Flutter apps for **HR tech, recruitment, CRM and car
 | Industry | Where I worked in it |
 |---|---|
 | **HR tech (HRMS)** | EzNxT: attendance, leave and approval workflows for employees and managers |
-| **Biometric attendance** | EzNxT: attendance check-in on the phone |
+| **Biometric attendance** | EzNxT: face-based attendance check-in with liveness checks |
 | **CRM and team communication** | EzNxT: CRM and real-time team chat |
 | **B2B SaaS** | EzNxT: one app used by multiple client companies |
 | **Recruitment** | Hire22.ai: anonymous candidate profiles and direct connections with HR |
-| **Career tech** | EzCareers.ai: resume building, ATS scoring and LinkedIn profile import |
+| **Career tech** | EzCareers.ai: resume building, ATS scoring and LinkedIn profile review |
 
 In my own projects I've also worked on **fintech** (Tickora, a stock trading simulator) and a **B2B product catalogue** website (AIMS).
 
