@@ -30,12 +30,12 @@ Offline-first rich-text resume editor with 6 templates, PDF export and ATS scori
 - Wrote **270+ unit, widget and BLoC test files**
 - Automated signed Android and iOS builds with **GitLab CI/CD and Fastlane**
 
-## Open-source projects
+## Projects
 
 - **[Tickora](https://github.com/rashifarhan/tickora-flutter)** · Simulated real-time stock trading app with watchlists, Buy/Sell and live portfolio P&L. Clean Architecture, BLoC, SQLite, 80+ tests and a walkthrough video.
 - **[NewsPlus](https://github.com/rashifarhan/news_plus)** · News app with personalised categories and offline saved articles. Clean Architecture, BLoC, Retrofit, Floor.
 - **[Stock Watchlist](https://github.com/rashifarhan/stock_watchlist)** · Stock search with a local watchlist. BLoC, Dio, Hive, Freezed.
-- **[Netflix clone](https://github.com/rashifarhan/netflix_app)** · Multi-screen Netflix-style app with a short-video feed. BLoC, Injectable, Dartz, TMDB API.
+- **[AIMS website](https://github.com/rashifarhan/aims-website)** · Bilingual (English/Arabic) website redesign for a Dubai security-products distributor, with a 162-product catalogue and Playwright and accessibility tests. Next.js 16, React 19, TypeScript, Tailwind.
 
 ## Languages and tools
 
