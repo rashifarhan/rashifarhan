@@ -2,13 +2,26 @@
 
 **Flutter developer for Android and iOS** · 3 years 8 months · Bengaluru, India · Immediate joiner
 
-I build and ship production Flutter apps. As the only mobile developer at EzSpace Ventures, I built three apps from scratch and released them on Google Play and the App Store. I owned the architecture, offline-first data, native integrations, testing and releases.
+I build and ship production Flutter apps for **HR tech, recruitment, CRM and career-tech** products. As the only mobile developer at EzSpace Ventures, I built three apps from scratch and released them on Google Play and the App Store. I owned the architecture, offline-first data, native integrations, testing and releases.
 
 **Open to Flutter / mobile developer roles.**
 
 [LinkedIn](https://www.linkedin.com/in/rasi-farhan-06660720a/) · [Email](mailto:rashifarhan90@gmail.com) · [Resume (PDF)](https://github.com/rashifarhan/rashifarhan/blob/main/Rasi_Farhan_P_Flutter_Developer_Resume.pdf)
 
 ---
+
+## Industry experience
+
+| Industry | Where I worked in it |
+|---|---|
+| **HR tech (HRMS)** | EzNxT: attendance, leave and approval workflows for employees and managers |
+| **Biometric attendance** | EzNxT: attendance check-in on the phone |
+| **CRM and team communication** | EzNxT: CRM and real-time team chat |
+| **B2B SaaS** | EzNxT: one app used by multiple client companies |
+| **Recruitment** | Hire22.ai: anonymous candidate profiles and direct connections with HR |
+| **Career tech** | EzCareers.ai: resume building, ATS scoring and LinkedIn profile import |
+
+In my own projects I've also worked on **fintech** (Tickora, a stock trading simulator) and a **B2B product catalogue** website (AIMS).
 
 ## Apps I've shipped
 
